@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Eco-Friendly Water Bottle",
+    "price": 25.00,
+    "category": "Kitchen",
+    "description": "A stylish, reusable water bottle made from recycled materials.",
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "name": "Wireless Charging Pad",
+    "price": 45.00,
+    "category": "Electronics",
+    "description": "Charge your devices quickly without the mess of cables.",
+    "rating": 4.8
+  },
+  {
+    "id": 3,
+    "name": "Yoga Mat",
+    "price": 35.00,
+    "category": "Fitness",
+    "description": "High-grip, non-slip yoga mat for your daily workout.",
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "name": "Smart Notebook",
+    "price": 30.00,
+    "category": "Office",
+    "description": "Digitize your notes instantly with this smart reusable notebook.",
+    "rating": 4.6
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Speaker",
+    "price": 75.00,
+    "category": "Electronics",
+    "description": "Portable and waterproof with 12-hour battery life.",
+    "rating": 4.9
+  },
+  {
+    "id": 6,
+    "name": "Gourmet Coffee Beans",
+    "price": 22.00,
+    "category": "Kitchen",
+    "description": "Single-origin, medium roast coffee beans from Ethiopia.",
+    "rating": 4.8
+  },
+  {
+    "id": 7,
+    "name": "Adjustable Dumbbells",
+    "price": 150.00,
+    "category": "Fitness",
+    "description": "Save space with a full set of weights in one compact design.",
+    "rating": 4.7
+  },
+  {
+    "id": 8,
+    "name": "Ergonomic Office Chair",
+    "price": 250.00,
+    "category": "Office",
+    "description": "All-day comfort with adjustable lumbar support.",
+    "rating": 4.6
+  }
+]

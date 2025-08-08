@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character Set and Viewport for Responsiveness -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO and Page Information -->
+    <title>AI E-commerce Demo | Product Catalog</title>
+    <meta name="description" content="A demonstration of an e-commerce product catalog with an AI-powered recommendation engine.">
+
+    <!-- Link to the stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Preconnect to Google Fonts for faster font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>AI-Powered Product Catalog</h1>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Filter Controls Section -->
+        <section class="filters" aria-label="Product Filters">
+            <span>Filter by Category:</span>
+            <button data-category="All" aria-label="Show all products">All</button>
+            <button data-category="Kitchen" aria-label="Filter by Kitchen category">Kitchen</button>
+            <button data-category="Electronics" aria-label="Filter by Electronics category">Electronics</button>
+            <button data-category="Fitness" aria-label="Filter by Fitness category">Fitness</button>
+            <button data-category="Office" aria-label="Filter by Office category">Office</button>
+        </section>
+
+        <!-- Product Display Section -->
+        <section id="product-list-container" aria-live="polite">
+            <!-- The product grid will be dynamically inserted here by JavaScript -->
+            <div id="product-list" class="product-grid">
+                <!-- Initial loading message, will be replaced by products -->
+                <p>Loading products...</p>
+            </div>
+        </section>
+
+        <!-- AI Recommendations Section -->
+        <!-- This section is hidden by default and shown by JavaScript when a product is clicked -->
+        <section id="recommendations-section" style="display:none;" aria-live="polite">
+            <h2>You Might Also Like...</h2>
+            <div id="recommendation-list" class="product-grid">
+                <!-- Recommended products will be dynamically inserted here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer style="text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid #dee2e6; color: #6c757d; font-size: 0.9rem;">
+        <p>AI Developer Test Submission</p>
+        <p>&copy; 2024 - Built for Dredsoft Labs Assessment</p>
+    </footer>
+
+    <!-- Link to the JavaScript file -->
+    <!-- 'defer' attribute ensures the script runs after the HTML is parsed -->
+    <script src="script.js" defer></script>
+
+</body>
+</html>
